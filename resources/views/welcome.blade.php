@@ -2,185 +2,177 @@
 
 @section('content')
     <!-- Hero Section -->
-    <section class="relative min-h-[870px] flex items-center overflow-hidden bg-primary">
+    <section class="relative min-h-[750px] flex items-center overflow-hidden bg-primary">
         <div class="absolute inset-0 z-0">
-            <img class="w-full h-full object-cover opacity-30 mix-blend-overlay"
-                data-alt="Modern high-rise architectural detail with glass and steel reflecting a dramatic sunset sky in royal purple and gold tones"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxt7c_1xcvnmp8ofEmbPkAbCTF3r5pqIzU41SjTi-ZAxkReWJVjalAluNedZp5BEAg3FjuaPjIPD9ztC2Iz2aDUlsB4H81r44i9aN3wfu-2pCzWjvfgUXkjHf01_5h_cwd2cDPy5nx_4yscsJQkRhJakPAXx4VR9tJLnB1xu8Uia45-c4ipSAhHb0n6UNmcWDibX6WN5IG6_s2fWFk_XPkz05QO-P1GHKlgLbZrb7rVcBle4tz-0XHtSeHC6w7zzoauV6_V6KzBkc" />
-            <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent"></div>
+            <img class="w-full h-full object-cover opacity-40 mix-blend-overlay"
+                src="file:///C:/Users/Bankola/.gemini/antigravity/brain/81373adb-3364-4bff-bbe1-5fb7b842e12a/buffalo_narrows_hero_1777384823830.png" 
+                alt="Buffalo Narrows Landscape" />
+            <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/70 to-transparent"></div>
         </div>
         <div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
             <div class="max-w-3xl">
                 <span
-                    class="inline-block py-1 px-4 rounded-full bg-secondary-container text-on-secondary-fixed-variant font-label-sm mb-6 uppercase tracking-widest">Institutional
-                    Stability</span>
-                <h1 class="font-headline-xl text-white mb-6 leading-tight">Modernizing Our Future with <span
-                        class="text-secondary-fixed">Commanding Trust</span></h1>
-                <p class="text-body-lg text-slate-300 mb-10 max-w-2xl leading-relaxed">Buffalo Narrows EDC bridges
-                    traditional values with contemporary high-energy financial growth. We secure our community's
-                    prosperity through institutional stability and forward-thinking prestige.</p>
+                    class="inline-block py-1 px-4 rounded-full bg-secondary-container text-on-secondary-fixed-variant font-label-sm mb-6 uppercase tracking-widest border border-secondary/30">
+                    Economic Development Corporation
+                </span>
+                <h1 class="font-headline-xl text-white mb-6 leading-tight">
+                    Building on Our <span class="text-secondary-fixed">Strengths.</span>
+                </h1>
+                <p class="text-body-lg text-slate-300 mb-10 max-w-2xl leading-relaxed">
+                    Buffalo Narrows is the strategic hub of Northwest Saskatchewan. We bridge traditional values with modern economic opportunities to secure a prosperous future for our community.
+                </p>
                 <div class="flex flex-wrap gap-4">
                     <button
-                        class="bg-primary-container text-white px-8 py-4 rounded-lg font-bold flex items-center gap-2 hover:bg-surface-tint transition-all group">
+                        class="bg-secondary text-white px-8 py-4 rounded-lg font-bold flex items-center gap-2 hover:bg-surface-tint transition-all group shadow-lg shadow-secondary/20">
                         Explore Opportunities
-                        <span
-                            class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
                     </button>
                     <button
-                        class="border-2 border-secondary-fixed text-secondary-fixed px-8 py-4 rounded-lg font-bold hover:bg-secondary-fixed/10 transition-all">
-                        Our Governance
+                        class="border-2 border-white/30 text-white px-8 py-4 rounded-lg font-bold hover:bg-white/10 transition-all backdrop-blur-sm">
+                        About BNEDC
                     </button>
                 </div>
             </div>
         </div>
-        <!-- Floating Data Module -->
-        <div
-            class="absolute right-8 bottom-8 hidden xl:block bg-surface-container-lowest/10 backdrop-blur-md border border-white/10 p-8 rounded-xl shadow-2xl max-w-sm">
-            <div class="flex items-center gap-4 mb-6">
-                <div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
-                    <span class="material-symbols-outlined text-primary">trending_up</span>
-                </div>
-                <div>
-                    <p class="text-slate-400 font-label-sm uppercase tracking-wider">Current Growth Rate</p>
-                    <p class="text-white font-headline-md font-bold">+12.4% YoY</p>
-                </div>
+        
+        <!-- Quick Stats Overlay -->
+        <div class="absolute bottom-12 left-8 right-8 max-w-7xl mx-auto hidden lg:flex gap-12 text-white">
+            <div class="flex items-center gap-4">
+                <span class="text-3xl font-black text-secondary-fixed">1,400</span>
+                <span class="text-sm uppercase tracking-wider text-slate-400">Population</span>
             </div>
-            <div class="space-y-4">
-                <div class="h-1 bg-white/10 rounded-full overflow-hidden">
-                    <div class="h-full bg-secondary-fixed w-3/4"></div>
-                </div>
-                <p class="text-body-md text-slate-300">Strategic investments in local infrastructure and regional
-                    modernization projects.</p>
+            <div class="w-px h-10 bg-white/20"></div>
+            <div class="flex items-center gap-4">
+                <span class="text-3xl font-black text-secondary-fixed">3</span>
+                <span class="text-sm uppercase tracking-wider text-slate-400">Major Lakes</span>
+            </div>
+            <div class="w-px h-10 bg-white/20"></div>
+            <div class="flex items-center gap-4">
+                <span class="text-3xl font-black text-secondary-fixed">10km</span>
+                <span class="text-sm uppercase tracking-wider text-slate-400">White Sand Dunes</span>
             </div>
         </div>
     </section>
-    <!-- Value Propositions (Bento Grid) -->
-    <section class="tonal-layering-with-stack-lg-padding max-w-7xl mx-auto px-8">
-        <div class="text-center mb-16">
-            <h2 class="font-headline-lg text-primary mb-4">Strategic Pillars of Growth</h2>
-            <div class="w-24 h-1 bg-secondary mx-auto"></div>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
-            <!-- Large Card -->
-            <div
-                class="md:col-span-8 group bg-white rounded-xl shadow-sm border-t-4 border-secondary p-10 flex flex-col justify-between hover:shadow-xl transition-shadow">
-                <div>
-                    <div class="flex justify-between items-start mb-8">
-                        <span class="material-symbols-outlined text-5xl text-primary">account_balance</span>
-                        <span class="text-primary/10 font-black text-6xl">01</span>
-                    </div>
-                    <h3 class="font-headline-md text-primary mb-4">Institutional Investment</h3>
-                    <p class="text-body-md text-on-surface-variant max-w-lg mb-8 leading-relaxed">We leverage
-                        large-scale capital to drive sustainable development in Buffalo Narrows, focusing on
-                        long-term infrastructure and industrial modernization that honors our heritage while
-                        embracing the future.</p>
-                </div>
-                <div class="flex items-center gap-2 text-primary font-bold cursor-pointer group-hover:gap-4 transition-all">
-                    View Investment Framework <span class="material-symbols-outlined">chevron_right</span>
-                </div>
+
+    <!-- The Hub Section -->
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="font-headline-lg text-primary mb-6 leading-tight">The Gateway to the <span class="text-secondary">Northwest.</span></h2>
+                <p class="text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                    Located 425 km northwest of Prince Albert, Buffalo Narrows borders the magnificent Churchill Lake and Little Peter Pond Lake. We are a proud community where tradition meets progress.
+                </p>
+                <ul class="space-y-6">
+                    <li class="flex gap-4">
+                        <div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">landscape</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary mb-1">Strategic Location</h4>
+                            <p class="text-sm text-on-surface-variant">Central access to Big Peter Pond Lake and regional island networks.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">diversity_1</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary mb-1">Rich Heritage</h4>
+                            <p class="text-sm text-on-surface-variant">A vibrant community of traditional land users including hunting, fishing, and trapping.</p>
+                        </div>
+                    </li>
+                </ul>
             </div>
-            <!-- Tall Card -->
-            <div
-                class="md:col-span-4 bg-primary text-white rounded-xl p-10 flex flex-col justify-end relative overflow-hidden">
-                <img class="absolute inset-0 w-full h-full object-cover opacity-20"
-                    data-alt="A professional business meeting with tablets and financial charts on a sleek dark marble table"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnmEmMPHtvqbtt8oLsrSfP_LHBojhtYDQjpCjJfPbLiQfH5nLr9bcC1FpybtEGfX9tPTttODkaHXGD0W0h2UVSdpkxkQu5GfipETDEKLbzBDx7--oWogs_dCexqsl1IDgDfWCfD0l7ioadRGYonw7JSfXBHeFIWQCkCuIc_8co7tlyQis-C1Arw0bg_iSSkmkkj-fy9icD1IvrSTP7f66PBjeF1qriNVViaQ8PSJHLMnmVrJJbJvsjBzgBKtkAftMynCMhUhyVplQ" />
-                <div class="relative z-10">
-                    <h3 class="font-headline-md mb-4 text-secondary-fixed">Economic Resilience</h3>
-                    <p class="text-body-md text-slate-300 mb-6">Diversifying our regional portfolio to ensure
-                        multi-generational stability.</p>
-                    <button
-                        class="bg-secondary-fixed text-primary w-full py-3 rounded font-bold hover:bg-secondary transition-colors">Strategic
-                        Plan</button>
+            <div class="relative">
+                <div class="aspect-square bg-slate-100 rounded-2xl overflow-hidden shadow-2xl">
+                    <img class="w-full h-full object-cover" 
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIM_C8xtqUsvuMUfs8AcOxvBvJvOmBGC5BPvxoj65KPhrU30vHyRweJW5hJfMwSKW2GOg-Ii62sBP7Tia0fhcEbnjjMBoQalvqjpMdqgt6eUSEMzJxVaDdhtjvyZ83OQMl7TA5NZ0y4nOpwPryF_F4eNM9gKVO0_TDgD0OqDeA4e3kuod5DnQZGsfSX6R4QGMWIWdW5SotFEK1Puc3eTneqR4ubSRaVo0szHzVJbJIgzsL7zLajIhaDsM_Dn00Qbl6-diJUsRK9Kk" 
+                        alt="Buffalo Narrows Community" />
                 </div>
-            </div>
-            <!-- Small Card 1 -->
-            <div
-                class="md:col-span-4 bg-surface-container p-8 rounded-xl border border-outline-variant hover:bg-surface-container-high transition-colors">
-                <span class="material-symbols-outlined text-primary mb-6 text-4xl">groups</span>
-                <h3 class="font-headline-md text-primary mb-2">Community Trust</h3>
-                <p class="text-body-md text-on-surface-variant">Transparency in governance and accountability to our
-                    local stakeholders.</p>
-            </div>
-            <!-- Small Card 2 -->
-            <div
-                class="md:col-span-4 bg-surface-container p-8 rounded-xl border border-outline-variant hover:bg-surface-container-high transition-colors">
-                <span class="material-symbols-outlined text-primary mb-6 text-4xl">lightbulb</span>
-                <h3 class="font-headline-md text-primary mb-2">Modern Innovation</h3>
-                <p class="text-body-md text-on-surface-variant">Supporting tech-forward enterprises that create
-                    high-value local employment.</p>
-            </div>
-            <!-- Small Card 3 -->
-            <div
-                class="md:col-span-4 bg-secondary-fixed p-8 rounded-xl flex items-center justify-between group cursor-pointer">
-                <div>
-                    <h3 class="font-headline-md text-primary mb-1">Join Us</h3>
-                    <p class="text-body-md text-on-secondary-fixed-variant">Inquire about partnerships</p>
+                <div class="absolute -bottom-6 -left-6 bg-secondary text-white p-8 rounded-xl shadow-xl max-w-[240px]">
+                    <p class="font-serif italic text-lg leading-relaxed">"More than a great place to visit; it is a great place to live."</p>
                 </div>
-                <span
-                    class="material-symbols-outlined text-primary text-4xl group-hover:translate-x-2 transition-transform">arrow_forward</span>
             </div>
         </div>
     </section>
-    <!-- Stats Section -->
-    <section class="bg-primary text-white py-20 mt-stack-lg">
-        <div class="max-w-7xl mx-auto px-8 grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
-            <div>
-                <p class="text-5xl font-serif font-black text-secondary-fixed mb-2">$140M+</p>
-                <p class="text-slate-400 font-label-sm uppercase tracking-widest">Assets Under Management</p>
+
+    <!-- Natural Assets Grid -->
+    <section class="py-24 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-headline-lg text-primary mb-4">Natural Assets & Recreation</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto"></div>
             </div>
-            <div>
-                <p class="text-5xl font-serif font-black text-secondary-fixed mb-2">45+</p>
-                <p class="text-slate-400 font-label-sm uppercase tracking-widest">Active Partnerships</p>
-            </div>
-            <div>
-                <p class="text-5xl font-serif font-black text-secondary-fixed mb-2">1.2k</p>
-                <p class="text-slate-400 font-label-sm uppercase tracking-widest">Jobs Created</p>
-            </div>
-            <div>
-                <p class="text-5xl font-serif font-black text-secondary-fixed mb-2">15yr</p>
-                <p class="text-slate-400 font-label-sm uppercase tracking-widest">Strategic Vision</p>
-            </div>
-        </div>
-    </section>
-    <!-- Call to Action -->
-    <section class="tonal-layering-with-stack-lg-padding px-8 bg-white relative">
-        <div
-            class="max-w-5xl mx-auto bg-surface-container-low rounded-2xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
-            <div class="p-12 md:w-3/5">
-                <h2 class="font-headline-lg text-primary mb-6">Ready to Invest in Our Collective Future?</h2>
-                <p class="text-body-lg text-on-surface-variant mb-8 leading-relaxed">Whether you are an
-                    institutional partner or a local entrepreneur, Buffalo Narrows EDC provides the stable
-                    foundation required for ambitious growth.</p>
-                <form class="space-y-4">
-                    <div class="relative">
-                        <label class="block font-label-sm text-primary mb-1">NAME</label>
-                        <input
-                            class="w-full border-0 border-b-2 border-outline-variant focus:border-secondary transition-all py-2 bg-transparent outline-none"
-                            type="text" />
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                <!-- Sand Dunes -->
+                <div class="md:col-span-8 relative h-[450px] rounded-3xl overflow-hidden group shadow-xl">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                        src="file:///C:/Users/Bankola/.gemini/antigravity/brain/81373adb-3364-4bff-bbe1-5fb7b842e12a/buffalo_narrows_sand_dunes_1777384845549.png" 
+                        alt="Buffalo Narrows Sand Dunes" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-10">
+                        <span class="inline-block px-3 py-1 bg-secondary text-white text-xs font-bold rounded-full mb-4 uppercase tracking-widest">Natural Wonder</span>
+                        <h3 class="font-headline-md text-white mb-2">10km Pure White Sand Dunes</h3>
+                        <p class="text-slate-300 max-w-xl">One of the most impressive beaches in Canada, located on the southeast side of Big Buffalo Lake.</p>
                     </div>
-                    <div class="relative">
-                        <label class="block font-label-sm text-primary mb-1">EMAIL ADDRESS</label>
-                        <input
-                            class="w-full border-0 border-b-2 border-outline-variant focus:border-secondary transition-all py-2 bg-transparent outline-none"
-                            type="email" />
+                </div>
+                
+                <!-- Recreation Card -->
+                <div class="md:col-span-4 bg-primary text-white rounded-3xl p-10 flex flex-col justify-between shadow-xl">
+                    <div>
+                        <span class="material-symbols-outlined text-secondary text-5xl mb-6">sailing</span>
+                        <h3 class="font-headline-md mb-4 text-secondary-fixed">Year-Round Adventure</h3>
+                        <p class="text-slate-300 leading-relaxed">From world-class fishing and boating in the summer to snowmobiling and skiing in the winter.</p>
                     </div>
-                    <button
-                        class="mt-8 bg-primary text-white px-10 py-4 rounded-lg font-bold shadow-lg hover:shadow-primary/20 transition-all">Submit
-                        Inquiry</button>
-                </form>
-            </div>
-            <div class="md:w-2/5 bg-primary relative min-h-[300px]">
-                <img class="absolute inset-0 w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-700"
-                    data-alt="Professional financial analyst review documents in a sleek modern office setting with golden hour lighting"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxtz8lXMIwfZxiN3Yu7BXjn-HiTjvebkcnfHtYgCmwW1Q5oBR-DCWAhr2PO1gpYh_59fHCwo8ac-rL_MAQ6cXOux56ukV353q8i9og5dkNcB_-AHSlWKWGSxe0g5A5EhwCMC7AssXEBYqaRJuv4ovhp50oEBMkXmvHpiF55vz4sN0AIqetseOgFKRasYxdr-79iejul7kMd6ll_sBtV1VrcuoANXQuNkq2UK5TRMslvw1tT4NXyGRBPyu7cv93QJvO31CAcC4-feQ" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-8">
-                    <div class="border-l-4 border-secondary-fixed pl-6">
-                        <p class="text-white italic text-body-md">"The institution that builds today, secures
-                            tomorrow."</p>
-                    </div>
+                    <button class="w-full py-4 border border-secondary/50 rounded-xl font-bold hover:bg-secondary transition-colors text-secondary-fixed">View Directory</button>
+                </div>
+
+                <!-- Island Access -->
+                <div class="md:col-span-4 bg-white p-8 rounded-3xl border border-outline-variant shadow-sm flex flex-col justify-between">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-4">waves</span>
+                    <h4 class="font-bold text-primary mb-2 text-xl">Island Networks</h4>
+                    <p class="text-on-surface-variant text-sm mb-6">Endless islands, bays, and rivers accessible all year round for sightseeing and touring.</p>
+                    <a href="#" class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all">Explore Waterways <span class="material-symbols-outlined">chevron_right</span></a>
+                </div>
+
+                <!-- Wildlife -->
+                <div class="md:col-span-4 bg-white p-8 rounded-3xl border border-outline-variant shadow-sm flex flex-col justify-between">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-4">nature</span>
+                    <h4 class="font-bold text-primary mb-2 text-xl">Boreal Wildlife</h4>
+                    <p class="text-on-surface-variant text-sm mb-6">An abundance of wildlife, fish, and diverse bird species in their natural habitat.</p>
+                    <a href="#" class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all">Nature Guide <span class="material-symbols-outlined">chevron_right</span></a>
+                </div>
+
+                <!-- Economic Opportunity -->
+                <div class="md:col-span-4 bg-secondary-fixed text-primary p-8 rounded-3xl shadow-lg flex flex-col justify-between">
+                    <span class="material-symbols-outlined text-4xl mb-4">trending_up</span>
+                    <h4 class="font-bold mb-2 text-xl">Economic Growth</h4>
+                    <p class="text-on-secondary-fixed-variant text-sm mb-6">Invest in the regional hub of Northwest Saskatchewan. Phase 2 developments coming soon.</p>
+                    <a href="#" class="font-black flex items-center gap-2 hover:gap-4 transition-all">View Portfolios <span class="material-symbols-outlined">arrow_forward</span></a>
                 </div>
             </div>
         </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-primary text-white text-center relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-8 relative z-10">
+            <h2 class="font-headline-lg mb-8 leading-tight">Ready to Build Your Future in <span class="text-secondary-fixed">Buffalo Narrows?</span></h2>
+            <p class="text-body-lg text-slate-300 mb-12">
+                Whether you are looking for a new place to call home or a strategic investment opportunity, we are here to facilitate your success.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <button class="bg-secondary text-white px-10 py-4 rounded-full font-bold hover:scale-105 transition-transform">
+                    Contact BNEDC Office
+                </button>
+                <button class="border-2 border-white text-white px-10 py-4 rounded-full font-bold hover:bg-white hover:text-primary transition-all">
+                    Latest News & Events
+                </button>
+            </div>
+        </div>
+        <!-- Decorative elements -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -ml-32 -mb-32"></div>
     </section>
 @endsection
